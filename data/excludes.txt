@@ -4,7 +4,9 @@
 12factor.net # software methodology project
 1843magazine.com
 18f.org
+18words.com # daily word game
 19thnews.org # nonprofit newsroom
+1password.com # password management company with a multi-author blog
 1password.community # company community
 24ways.org # web-development publication
 2600.com # technology publication
@@ -163,6 +165,7 @@ aopa.org # aviation association
 aosabook.org
 api-docs.deepseek.com
 apmreports.org # nonprofit newsroom
+apollo.com # investment firm with multi-author publications
 app.dealroom.co # company news feed without individual authors
 app.radicle.xyz
 appfairness.org # nonprofit technology organization
@@ -179,6 +182,8 @@ arduino.cc # open-source hardware/software organization
 argdown.org # open-source documentation project
 arin.net # nonprofit Internet registry
 arkeonews.net # archaeology publication
+arkm.com # blockchain analytics platform and corporate publications
+arm.jonpalmisc.com # mirror of Arm instruction set documentation
 arrl.org # amateur-radio association
 arstechnica.co.uk
 arstechnica.com
@@ -257,6 +262,7 @@ beekeeperstudio.io # software project/company
 beeper.com
 beets.io # open-source software project
 beeware.org # open-source software organization
+beige.party # Mastodon instance
 belfasttelegraph.co.uk # newspaper
 bemyeyes.org # nonprofit accessibility organization
 bento.page # interactive app, not a blog
@@ -555,6 +561,7 @@ cabinetmagazine.org # magazine with multiple authors
 cacm.acm.org
 cactuscompute.com # unauthored product launch
 caimito.net
+calif.io # security company with a multi-author newsletter
 caltech.edu
 cam.ac.uk
 cambridgeblog.org
@@ -601,6 +608,7 @@ civai.org
 cjr.org
 claude.ai # multi-user hosting platform
 claude.com
+claude.dev # AI developer site with a multi-author blog
 claudecodecamp.com
 cleantechnica.com
 clerky.com # unauthored company announcement
@@ -672,6 +680,7 @@ crunchydata.com
 cryptome.org
 crystal-lang.org
 crystalverse.com
+cs.cmu.edu/learn # university course and lecture catalog
 cs.cornell.edu/courses
 cs.unc.edu/~stotts
 cs.utexas.edu
@@ -827,6 +836,8 @@ elm-lang.org
 elysian.press
 emacsconf.org # open-source community conference
 emacssurvey.org # open-source community project
+emudhra.com # digital identity company with a corporate blog
+emudhra.we-have-a-problem.com # multi-author security report
 en.refund4freedom.org # advocacy campaign, not a blog
 en.wikisource.org # collaborative digital library
 enclose.horse
@@ -906,6 +917,7 @@ firebase.com
 firefly-iii.org # open-source software project
 firefox-replay.com
 firefox.com # corporate software and release-notes site
+fireworks.ai # AI infrastructure company with a multi-author blog
 firstlook.org
 firstpost.com # newsroom with multiple authors
 firstround.com
@@ -1027,6 +1039,7 @@ haaretz.com
 habr.com
 hachyderm.io
 hackaday.com
+hackerbooks.org # Hacker News book recommendation tool
 hackernewstrends.com # data visualization tool, not a blog
 hackernoon.com
 hackerone.com
@@ -1154,6 +1167,7 @@ jetbrains.com
 jetkvm.com # corporate product blog
 jfrog.com # corporate research publication with multiple authors
 jitsi.org
+jivx.com # Japanese-learning app with a team-authored atlas
 jmail.world
 john.fun # interactive project collection, not a blog
 joindiaspora.com
@@ -1166,6 +1180,7 @@ joyent.com
 jsfiddle.net
 jsoncanvas.org
 julialang.org
+kadoa.com # financial data platform with corporate publications
 kaggle.com # data-science platform and company
 kagi.com
 kakoune.org # collaborative software project
@@ -1183,6 +1198,7 @@ kicad.org # open-source software project
 kidpix.app
 killscreen.com # magazine with multiple authors
 killthecookiebanner.eu # multi-organization advocacy campaign
+kimi.ai # AI product site with a corporate research blog
 kimi.com
 kindlemodding.org
 klarasystems.com # company publication with multiple authors
@@ -1210,9 +1226,12 @@ latent.space
 laurentiugabriel.github.io # resume and interactive project site
 lavabit.com
 lawfaremedia.org
+layer3intel.com # cybersecurity product site with organizational research
 leaddev.com # professional publication with multiple authors
+leanprover-community.github.io # multi-author Lean community site
 learn.microsoft.com
 learningmusic.ableton.com
+lectronz.com # hardware marketplace with seller-authored news
 lesnumeriques.com
 lesswrong.com
 letsdatascience.com
@@ -1226,6 +1245,7 @@ lighthousereports.com # collaborative investigative newsroom
 liliputing.com
 linaro.org # open-source engineering organization
 linear.app # company publication with multiple authors
+linebender.org # organization with a multi-author blog
 link.springer.com
 linode.com
 linuxcontainers.org # open-source software project
@@ -1343,6 +1363,7 @@ militarytimes.com # newsroom with multiple authors
 mimo.xiaomi.com # Xiaomi team website and blog
 mindgard.ai # cybersecurity company
 minds.md
+minesweeper.mikelacher.com # browser game, not a blog
 minneapolisfed.org # institutional economic publication
 missionlocal.org
 mistral.ai
@@ -1432,6 +1453,7 @@ newstatesman.com
 nextgov.com
 nextjs.org
 nextplatform.com
+nfsu2.xyz # browser game, not a blog
 ngrok.com # company blog with multiple authors
 niemanlab.org
 nightshade.cs.uchicago.edu
@@ -1516,6 +1538,7 @@ opensource.googleblog.com
 opensource.posit.co # company publication with multiple authors
 openssl.org
 opentf.org
+opentools.studio # collaborative open hardware project
 openwall.com
 operating-system-in-1000-lines.vercel.app
 opinionator.blogs.nytimes.com
@@ -1631,6 +1654,7 @@ pyinfra.com
 python.org
 pytorch.org
 qemu.org # open-source virtualization project
+quad9.net # nonprofit DNS service with a multi-author blog
 qualcomm.com
 qualys.com
 quantamagazine.org
@@ -1866,6 +1890,7 @@ stolen-thoughts.com # multi-author research site
 stopflock.com
 store.steampowered.com
 storymaps.arcgis.com # shared publishing platform
+strandsagents.com # open-source project with a multi-author blog
 streaming.media.ccc.de
 stripe.com
 strongtowns.org
@@ -1920,6 +1945,7 @@ techpowerup.com # technology publication with multiple authors
 techreport.com
 techrepublic.com
 techspot.com
+techstackups.com # multi-author technology publication
 techxplore.com
 telegram.org
 temporal.io # corporate blog with multiple authors
@@ -2081,6 +2107,7 @@ venturehacks.com
 vercel.com
 vibilagare.se
 victoriametrics.com # corporate blog with multiple authors
+videocardz.com # multi-author PC hardware news publication
 videogameschronicle.com # newsroom with multiple authors
 videolan.org
 virtualosmuseum.org
