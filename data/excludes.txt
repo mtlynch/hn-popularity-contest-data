@@ -11,6 +11,7 @@
 24ways.org # web-development publication
 2600.com # technology publication
 2ndquadrant.com # PostgreSQL company
+30papers.com # curated reading list
 37signals.com
 38north.org # policy publication
 3ders.org # 3D-printing publication
@@ -22,8 +23,10 @@
 6sqft.com # local publication
 7pace.com # software company
 80000hours.org
+8rank.ai # multi-author security research
 911realtime.org # collaborative educational project
 99designs.com # design marketplace company
+99helpers.com # file hosting service and team blog
 99percentinvisible.org
 9elements.com # software company
 9news.com.au # newsroom
@@ -32,6 +35,7 @@
 a16z.com
 a16zcrypto.com # venture-capital firm
 aalto.fi # university
+aardappel.github.io # programming language documentation
 aarp.org # nonprofit membership organization
 aasm.org
 abagames.github.io
@@ -43,6 +47,7 @@ abcnews4.com
 ableton.com # music-software company
 ably.com # software company
 ably.io # software company
+about.doordash.com # company news site
 about.fb.com
 about.gitlab.com
 about.iceland.co.uk # corporate history site
@@ -58,6 +63,7 @@ accessnow.org # nonprofit rights organization
 accu.org # programming association
 aclu.org
 act.eff.org
+action.wemove.eu # petition platform
 actualbudget.com # open-source software project
 adacore.com # software company
 adafruit.com # hardware and open-source company
@@ -69,6 +75,7 @@ adguard-vpn.com # privacy-software company
 adguard.com
 adn.com # newspaper with multiple authors
 adoptingerlang.org # collaborative Erlang guide
+ads.openai.com # OpenAI advertising platform
 advances.sciencemag.org
 adventofcode.com
 adweek.com # media-industry publication
@@ -84,6 +91,7 @@ aftermath.site
 age-verifier.kibty.town
 agelesslinux.org
 agent-safehouse.dev
+agentexecutor.io # task execution software
 ai-2027.com # multi-author research report
 ai.berkeley.edu # university research program
 ai.facebook.com
@@ -99,6 +107,7 @@ airbyte.com # software company
 airbyte.io # software company
 airfactsjournal.com # aviation publication
 airgradient.com
+airport.apunen.com # airport game
 airtable.com # software company
 airyx.org # open-source operating-system project
 aisle.com
@@ -107,11 +116,13 @@ ajc.com # newspaper with multiple authors
 akamai.com # technology company
 al-monitor.com # news publication
 al.com # newsroom
+aleph-alpha.com # AI company
 algolia.com # software company
 algorithmicbotany.org # research project
 algorithmwatch.org # nonprofit research organization
 alibabacloud.com # technology company
 alignment.anthropic.com # multi-author research publication
+alignment.openai.com # multi-author research site
 alignmentforum.org # collaborative research forum
 alistapart.com
 aljazeera.com
@@ -121,6 +132,7 @@ allthatsinteresting.com # media publication
 allthingsd.com
 almalinux.org # open-source Linux project
 alphagalileo.org # science news service
+alphaxiv.org # research discussion platform
 alpinelinux.org # open-source Linux project
 alqst.org
 alz-journals.onlinelibrary.wiley.com # multi-author academic journals
@@ -133,6 +145,7 @@ americaspace.com # space publication
 amiga-news.de # news site with multiple authors
 amnh.org # natural-history museum and research institution
 amny.com # newspaper
+amplifying.ai # AI benchmarking company
 ams.org
 amusingplanet.com # science-and-history publication
 anaconda.com # software company
@@ -150,6 +163,7 @@ annas-archive.gl
 annas-archive.li
 annas-archive.org
 annas-blog.org
+anoma.ly # product studio
 answer.ai
 ant.design # open-source software project
 antelang.org # programming-language project
@@ -158,20 +172,25 @@ anthropocenemagazine.org # environmental publication
 antigonejournal.com # cultural publication
 antithesis.com
 anvil.works # software company
+anyhumanever.com # interactive population simulation
 anyscale.com # software company
 anytype.io # software company
 aomedia.org # open-media industry alliance
 aopa.org # aviation association
 aosabook.org
+apfel.franzai.com # local AI tool
 api-docs.deepseek.com
+apiiro.com # software security company
 apmreports.org # nonprofit newsroom
 apollo.com # investment firm with multi-author publications
 app.dealroom.co # company news feed without individual authors
+app.oravys.com # conversation analysis application
 app.radicle.xyz
 appfairness.org # nonprofit technology organization
 appleinsider.com
 apps.apple.com
 archaeology.org # archaeology publication and institute
+architectlabs.com # AI research company
 archiveofourown.org # nonprofit archive
 archiveteam.org # digital-preservation organization
 archlinux.org # open-source Linux project
@@ -209,6 +228,7 @@ asus.com # product catalog, not a blog
 atlasobscura.com
 atlasof.space
 atlassian.com
+atlasum.net # technology consultancy
 atproto.com # open-source protocol organization
 atuin.sh # open-source software project
 audacityteam.org # open-source audio project
@@ -216,6 +236,7 @@ audio-video.gnu.org
 audioasylum.com # audio discussion community
 audubon.org # nonprofit conservation organization
 augmental.tech # company product site
+authorsguild.org # writers association
 authzed.com # software company
 autocar.co.uk
 autodesk.com # software company
@@ -248,6 +269,7 @@ bankofengland.co.uk
 basecamp.com # software company
 baserow.io # software company
 baseten.co
+bastardica.mitpit.com # font manipulation app
 bastionzero.com # cybersecurity company
 battleforthenet.com
 bay12forums.com # gaming community forum
@@ -265,11 +287,14 @@ beeware.org # open-source software organization
 beige.party # Mastodon instance
 belfasttelegraph.co.uk # newspaper
 bemyeyes.org # nonprofit accessibility organization
+bend-lang.com # collaborative programming language project
 bento.page # interactive app, not a blog
+berkeleyside.org # local newsroom
 berkshirehathaway.com
 betabeat.com
 betakit.com # technology publication
 betanews.com # technology publication
+betterdatacenterproject.com # community advocacy organization
 bevyengine.org
 bfi.uchicago.edu # university research institute
 bfl.ai # organizational company blog
@@ -277,6 +302,7 @@ bgr.com
 bigbrotherwatch.org.uk # nonprofit civil-liberties organization
 bignerdranch.com # software-education company
 bigthink.com
+bigwords.page # sign-making app
 bikebiz.com # cycling publication
 bikeindex.org # nonprofit bicycle registry
 billboard.com # music publication
@@ -285,8 +311,10 @@ binarly.io # cybersecurity company
 binghamton.edu # university
 biorxiv.org
 birdnet.cornell.edu # university research project
+birdy.chat # messaging application
 birmingham.ac.uk # university
 birminghammail.co.uk # newspaper
+bitchat.free # messaging app
 bitcoin.org # open-source cryptocurrency project
 bitcoinfoundation.org # nonprofit cryptocurrency organization
 bitcointalk.org
@@ -297,10 +325,12 @@ bitwarden.com
 bizjournals.com
 bjango.com # software company
 bjsm.bmj.com
+bkhmsi.github.io # interactive memorial project
 blackhat.com
 blackmagicdesign.com
 bleepingcomputer.com
 blender.org
+blesswrong.com # interactive quiz
 blitzortung.org # community sensor-network project
 blockchain.com # financial-technology company
 blocksandfiles.com # technology publication
@@ -340,6 +370,7 @@ blog.chainalysis.com
 blog.chef.io
 blog.chromium.org
 blog.circleci.com
+blog.citp.princeton.edu # university research center blog
 blog.clearbit.com
 blog.cloudflare.com
 blog.clubhouse.com
@@ -351,6 +382,7 @@ blog.computationalcomplexity.org
 blog.couchdb.org
 blog.coursera.org
 blog.data.gov.sg
+blog.dera.page # multi-author technology blog
 blog.diasporafoundation.org
 blog.digg.com
 blog.digitalocean.com
@@ -382,6 +414,7 @@ blog.getdropbox.com
 blog.gitbutler.com
 blog.github.com
 blog.golang.org
+blog.haskell.org # multi-author language blog
 blog.hasura.io
 blog.heroku.com
 blog.instagram.com
@@ -399,6 +432,7 @@ blog.kagi.com
 blog.kaspersky.com
 blog.kubernetes.io
 blog.lareviewofbooks.org
+blog.laserphile.com # multi-author technology blog
 blog.last.fm
 blog.leavemealone.app
 blog.linkedin.com
@@ -411,6 +445,7 @@ blog.mailgun.net
 blog.malwarebytes.com
 blog.mapbox.com
 blog.mariadb.org
+blog.metabrainz.org # community blog
 blog.modelcontextprotocol.io # jointly authored project blog
 blog.mozilla.com
 blog.mozilla.org
@@ -426,8 +461,11 @@ blog.pandora.com
 blog.parse.com
 blog.patreon.com
 blog.playcanvas.com # company blog with multiple authors
+blog.playstation.com # multi-author gaming blog
+blog.podman.io # multi-author project blog
 blog.portswigger.net
 blog.priceonomics.com
+blog.projectnightcrawler.dev # multi-author research blog
 blog.pypi.org
 blog.qt.io
 blog.quora.com
@@ -449,6 +487,7 @@ blog.sfgate.com
 blog.smartbear.com
 blog.stackoverflow.com
 blog.system76.com
+blog.tangled.org # multi-author development blog
 blog.thunderbird.net
 blog.timescale.com
 blog.torproject.org
@@ -464,6 +503,7 @@ blog.twitpic.com
 blog.twitter.com
 blog.uber.com
 blog.udacity.com
+blog.ui.com # corporate blog
 blog.unity.com
 blog.us.playstation.com
 blog.usejournal.com
@@ -518,6 +558,7 @@ bloomberg.github.io
 bloombergquint.com
 bloombergview.com
 bluewin.ch # news site with multiple authors
+bmi.usercontent.opencode.de # government project documentation
 bmj.com
 bnnbloomberg.ca
 boilingsteam.com
@@ -533,11 +574,14 @@ brew.sh
 briarproject.org # open-source communications project
 brookings.edu
 bropages.org # collaborative developer documentation
+brown.edu # university website
 browser.geekbench.com # generated benchmark records, not a blog
 browsergate.eu
 bsky.app
 bsky.social
+bubbles.town # community platform
 buf.build # company blog with multiple authors
+bugmenot.com # crowdsourced service
 bugs.chromium.org
 bugs.debian.org
 bugs.launchpad.net
@@ -552,6 +596,7 @@ businessweek.com
 businesswire.com
 busy.bar
 buttondown.com/blog # company blog with multiple authors
+buttons.joshwcomeau.com # interface sound library
 buzzfeednews.com
 c2.com
 c3-lang.org # programming-language project
@@ -562,6 +607,7 @@ cacm.acm.org
 cactuscompute.com # unauthored product launch
 caimito.net
 calif.io # security company with a multi-author newsletter
+calmatters.digitaldemocracy.org # legislative tracking platform
 caltech.edu
 cam.ac.uk
 cambridgeblog.org
@@ -575,6 +621,7 @@ cardiff.ac.uk # university
 cardinalnews.org # nonprofit newsroom
 carryology.com # publication with multiple authors
 casio.com # product catalog, not a blog
+cc.storyfox.cz # software reference sheet
 ccc.de
 ccs.neu.edu # university research center
 ccunpacked.dev
@@ -589,16 +636,20 @@ chalmers.se # university
 changelog.com
 channel9.msdn.com
 channelnewsasia.com # newsroom with multiple authors
+channelsurfer.tv # video player
 chaos.social
 chat.openai.com
 chatgpt.com # multi-user hosting platform
 cheapskatesguide.org
 chemistryworld.com
+chetaslua.github.io # interactive ASCII demo
 chicagotribune.com
 chipsandcheese.com
 chrome.blogspot.com
 chronicle.com
+ciphercue.com # cybersecurity intelligence platform
 circleci.com
+cirg.org # research group
 citizenlab.ca
 citizens-initiative.europa.eu # collaborative civic campaign
 citusdata.com
@@ -606,6 +657,8 @@ city-journal.org
 citylab.com
 civai.org
 cjr.org
+clashreport.com # defense newsroom
+classaction.org # legal news and information service
 claude.ai # multi-user hosting platform
 claude.com
 claude.dev # AI developer site with a multi-author blog
@@ -617,6 +670,7 @@ clicks.tech
 clojure.org
 cloud.google.com
 cloudflarestatus.com
+cloudinabottle.org # project release notes by the Imbue team
 cloudplatform.googleblog.com
 cmu.edu # university
 cnx-software.com
@@ -660,23 +714,31 @@ computer.org # multi-author research publication
 computerhistory.org
 computerweekly.com # technology publication with multiple authors
 computerworld.com
+construct22.com # group chat product
 consumerist.com
 consumerreports.org
 consumerrights.wiki
 copilot.github.com
 copy.fail
+cordcuttersnews.com # streaming news publication
 coreos.com
 cosmosmagazine.com
 courses.csail.mit.edu
 courthousenews.com
+cphpost.dk # Danish news publication
+crankgpt.com # interactive hardware demonstration
 crates.io
 creepylink.com # URL shortener tool, not a blog
 crimethinc.com # collectively authored publication
+crissyfield.de # security consultancy research team
 crookedtimber.org # group blog with multiple authors
+crowdgpt.net # collaborative AI project
 crowdsupply.com # hardware company and marketplace
 cruncher.ch
 crunchgear.com
 crunchydata.com
+cryptocellar.org # historical archive with multiple contributors
+cryptography-letter.ai # joint statement by researchers
 cryptome.org
 crystal-lang.org
 crystalverse.com
@@ -699,6 +761,7 @@ cve.org # industry program website, not a blog
 cyberinsider.com
 cyberlaw.stanford.edu
 cybernews.com
+cyberplace.social # social network
 daily.jstor.org
 dailycal.org # student newspaper with multiple authors
 dailydot.com
@@ -716,13 +779,17 @@ databasearchitects.blogspot.com
 databricks.com
 datacenterdynamics.com
 datacolada.org # publication with multiple authors
+dataforprogress.org # polling organization
 datatracker.ietf.org
+dawo.community # Dutch government technology community
 daylightcomputer.com
+dayzlegame.com # online game
 dbos.dev # company blog with multiple authors
 deadline.com
 dealbook.blogs.nytimes.com
 dealbook.nytimes.com
 debian.org
+declarative-dragging.github.io # multi-author research project
 decrypt.co
 deepmind.com
 deepmind.google
@@ -733,6 +800,8 @@ deno.com
 deno.land
 depot.dev # company blog with multiple authors
 designboom.com # editorial publication with multiple authors
+det.social # social network
+dev.meta.ai # Meta developer platform
 dev.to
 devblogs.microsoft.com/blog
 devblogs.microsoft.com/commandline
@@ -760,6 +829,7 @@ dezeen.com # magazine with multiple authors
 digest.bps.org.uk
 digiday.com
 digitalcourage.social
+digitalescapetools.com # privacy software directory
 digitalfoundry.net
 digitalocean.com
 dignitymemorial.com
@@ -770,6 +840,7 @@ discovermagazine.com
 discoverwildlife.com # magazine with multiple authors
 discoveryloop.com # company site, not a publication
 discussions.apple.com
+dispatch.techoversight.org # advocacy organization newsletter
 dissentmagazine.org # magazine with multiple authors
 distill.pub
 distrowatch.com
@@ -787,12 +858,14 @@ dogbolt.org # interactive developer tool, not a blog
 dogbunnypuzzle.com
 dolphin-emu.org
 dolthub.com
+donotnotify.com # notification app
 dontwordle.com # interactive game, not a blog
 doom-captcha.vercel.app
 dosaygo-studio.github.io
 dotnetfoundation.org # nonprofit open-source foundation
 dpa-international.com
 dpreview.com
+drawsolve.com # engineering analysis app
 drdobbs.com
 drive.com.au
 dronexl.co # newsroom with multiple authors
@@ -803,6 +876,7 @@ duckdb.org
 duckduckgo.com
 ducklabs.com # jointly authored company publication
 dutchnews.nl # newsroom with multiple authors
+e.foundation # mobile operating system foundation
 e360.yale.edu
 earendil.com # company publication with multiple authors
 earth.nullschool.net # interactive visualization, not a blog
@@ -815,12 +889,14 @@ echarts.apache.org
 eclecticlight.co
 eclipse.org # open-source software foundation
 economics.mit.edu # university economics department
+ecopv-eu.com # regulatory compliance company
 edera.dev # company blog with multiple authors
 edge.org
 edgedb.com
 edition.cnn.com
 editor.p5js.org
 editorconfig.org # open-source standards project
+education.ti.com # educational products portal
 eetimes.com
 eff.org
 effort.news # institutional newsroom
@@ -839,6 +915,7 @@ emacssurvey.org # open-source community project
 emudhra.com # digital identity company with a corporate blog
 emudhra.we-have-a-problem.com # multi-author security report
 en.refund4freedom.org # advocacy campaign, not a blog
+en.sedaily.com # financial newspaper
 en.wikisource.org # collaborative digital library
 enclose.horse
 encore.dev # company blog with multiple authors
@@ -851,7 +928,9 @@ engineering.shopify.com
 english.elpais.com
 english.kyodonews.net
 english.stackexchange.com
+enshittification.peng.ly # interactive product change index
 ente.com # software company
+entire.io # software company blog
 entrepreneur.venturebeat.com
 environment.ec.europa.eu
 eos.org
@@ -860,6 +939,7 @@ eprint.iacr.org
 equinox.space
 erlang.org
 esa.int
+esengine.github.io # coding agent project
 eslint.org # open-source software project
 eso.org
 esolangs.org # collaborative programming-language wiki
@@ -867,17 +947,23 @@ esquire.com
 etherpad.com
 ethw.org # collaborative institutional wiki
 ethz.ch
+eu-inc.org # advocacy campaign
+eupolicy.social # social network
 eurekalert.org
 eureporter.co
 eurogamer.net
 europarl.europa.eu
 european-alternatives.eu # directory of products, not a blog
 europeanbusinessmagazine.com
+europeancorrespondent.com # European newsroom
+eurosurveillance.org # scientific journal
 eveonline.com # corporate game-news site
 every.to
 everyuuid.com
 eweek.com
+ewtnnews.com # news network
 exercism.org # nonprofit programming-education organization
+exfilweights.org # interactive software project
 explore.zoom.us
 expression.fire.org # Foundation for Individual Rights and Expression publication
 expressjs.com # open-source software project
@@ -913,10 +999,12 @@ figma.com
 files.getdropbox.com
 finance.fortune.cnn.com
 fingerprint.com
+fire.org # civil liberties organization
 firebase.com
 firefly-iii.org # open-source software project
 firefox-replay.com
 firefox.com # corporate software and release-notes site
+firethering.com # technology news and software directory
 fireworks.ai # AI infrastructure company with a multi-author blog
 firstlook.org
 firstpost.com # newsroom with multiple authors
@@ -928,6 +1016,7 @@ flipperzero.one
 floor796.com
 fly.io
 fontsinuse.com # collaborative public archive
+forbrukerradet.no # consumer council
 foreignpolicy.com
 forgejo.org # open-source software project
 fortune.com
@@ -936,6 +1025,7 @@ fossil-scm.org # open-source software project
 fosstodon.org
 foto-webcam.eu
 foundation.mozilla.org
+four.htmx.org # collaborative project documentation
 fourmilab.ch
 foxbusiness.com
 frame.work
@@ -947,8 +1037,11 @@ freedom-to-tinker.com
 freedom.press
 freedombox.org # open-source software project
 freedos.org # open-source operating-system project
+freeink.org # e-reader project
 freenetproject.org # open-source software project
+freenode.net # community and news portal
 freethink.com
+frommers.com # travel publication
 frontiersin.org
 fs.blog
 fsf.org
@@ -957,6 +1050,7 @@ fullstackeconomics.com
 fundingsimulator.com
 fuse.wikichip.org
 fusion.net
+futuresearch.ai # AI company and research team
 futurism.com
 fy.blackhats.net.au
 gadgetreview.com
@@ -987,6 +1081,7 @@ githubstatus.com
 gitlab.com
 gitlab.freedesktop.org
 giza.mused.org
+global.fujitsu # technology company
 global.honda
 globalnews.ca
 gmailblog.blogspot.com
@@ -1017,20 +1112,26 @@ gothamist.com
 goto10retro.com # publication with guest authors
 gptzero.me
 gpuopen.com # corporate developer publication with multiple authors
+gpupartner.com # computing service
 gq.com
 graalvm.org # open-source runtime project
 grafana.com
+grandforksherald.com # local newspaper
 grapheneos.org # collaborative software project
 grapheneos.social
 graphics.reuters.com
 graphite.dev
 gravitational.com
+gravitylinux.org # Linux distribution team
 greptile.com
 grist.org
+grith.ai # team security blog
 groklaw.net
 groq.com
+groundworkcollaborative.org # economic policy organization
 gsb.stanford.edu
 guessingheadlights.com # newsroom with multiple authors
+guitoro.com # virtual guitar
 guix.gnu.org # collaborative project blog
 guru3d.com
 gutenberg.org
@@ -1043,6 +1144,7 @@ hackerbooks.org # Hacker News book recommendation tool
 hackernewstrends.com # data visualization tool, not a blog
 hackernoon.com
 hackerone.com
+hackers-1995.vercel.app # interactive film tribute
 hacks.mozilla.org
 hackster.io
 hagerty.com
@@ -1053,46 +1155,62 @@ harpers.org
 harvardmagazine.com # magazine with multiple authors
 hashicorp.com
 haskell.org
+hatchery.build # AI research team
+hatchet.run # software company and team blog
 haxe.org # open-source programming-language project
 hazyresearch.stanford.edu
 hbr.org
+hccf.onmy.cloud # computing foundation
 health.aws.amazon.com
+health.clevelandclinic.org # health publication
 health.harvard.edu # institutional health publication with multiple authors
 heartbleed.com
 heatmap.news # newsroom with multiple authors
 hedgehogreview.com # journal with multiple authors
 heise.de
 helenos.org # open-source operating-system project
+helgilibrary.com # financial and economic data service
 hellgatenyc.com
 hellmood.111mb.de
 help.openai.com
 helpx.adobe.com
 heraldscotland.com # newspaper with multiple authors
+herdr.dev # team behind a coding agent application
 heroku.com
 hetzner.com
 hex.ooo # multi-author republishing library
 heynote.com
+high5apps.github.io # OpenStreetMap plugin documentation
 highscalability.com
+hightouch.com # marketing software company
 hindenburgresearch.com
 hister.org # product site, not a blog
 historytoday.com
+hl2.slqnt.dev # browser game
 home-assistant.io
 home.cern
 hopkinsmedicine.org
+hormuz.pythonic.ninja # browser game
 hothardware.com
 howtogeek.com
 htmx.org
+http.cat # HTTP status image gallery
 httpie.io
 huggingface.co
 humblebundle.com
+hunton.com # law firm
+hy.tencent.ai # Tencent AI platform
+hy.tencent.com # Tencent AI platform
 hyperallergic.com
 i.gizmodo.com
 i.imgur.com
 iaea.org # institutional publication
 iana.org # Internet standards organization
 ibtimes.co.uk
+icon-sets.iconify.design # icon catalog
 icq.com
 identity.mozilla.com
+idiocracy.wtf # interactive entertainment site
 idris-lang.org # open-source programming-language project
 ieeexplore.ieee.org
 ifixit.com
@@ -1102,7 +1220,9 @@ igalia.com # corporate news site
 iihs.org # institutional research publication
 iism.org
 ij.org
+imaginationlibrary.com # literacy nonprofit
 imgur.com
+iminafleeting.com # simulated meeting audio app
 immersivemath.com
 immich.app
 inc.com
@@ -1118,6 +1238,7 @@ infisical.com # company blog with multiple authors
 influxdata.com
 influxdb.com
 infobip.com
+infohawk.com # product website
 infoq.com
 informationweek.com
 infosec.exchange
@@ -1127,6 +1248,7 @@ inkscape.org
 inkstitch.org # open-source software project
 innovativegenomics.org # research institute website with multiple authors
 inputmag.com
+inside-db.com # collaborative journalism investigation
 insideevs.com
 insidefacebook.com
 insideprecisionmedicine.com
@@ -1139,6 +1261,7 @@ investors.micron.com # corporate investor-relations publication
 io9.com
 iojs.org # open-source JavaScript runtime project
 ipfs.io
+ipo.anthropic.com # investor relations portal
 ipvm.com # company publication with multiple authors
 ipython.org # open-source software project
 iranintl.com
@@ -1147,6 +1270,7 @@ iroh.computer # company website and blog
 irssi.org # open-source email software project
 isaraerospace.com # corporate press publication
 isc.sans.edu
+ismy.blue # interactive color test
 isocpp.org # C++ standards organization
 isro.gov.in
 iterm2.com
@@ -1155,6 +1279,7 @@ itunes.apple.com
 itworld.com
 jacobin.com
 jacobinmag.com
+jai.scs.stanford.edu # university software project
 jalopnik.com
 jamanetwork.com
 japannews.yomiuri.co.jp # newsroom with multiple authors
@@ -1162,6 +1287,7 @@ japantimes.co.jp
 jaso1024.com
 jcgt.org # academic journal with multiple authors
 jdan.github.io # software project, not a blog
+jelly-ui.com # web component library
 jellyfin.org # open-source media-server project
 jetbrains.com
 jetkvm.com # corporate product blog
@@ -1171,12 +1297,14 @@ jivx.com # Japanese-learning app with a team-authored atlas
 jmail.world
 john.fun # interactive project collection, not a blog
 joindiaspora.com
+joinloops.org # social video platform
 joinpeertube.org
 jonty.github.io # project site, not a blog
 journals.aps.org # multi-author academic journal platform
 journals.plos.org
 journals.sagepub.com
 joyent.com
+jpmorgan.com # financial institution
 jsfiddle.net
 jsoncanvas.org
 julialang.org
@@ -1185,17 +1313,21 @@ kaggle.com # data-science platform and company
 kagi.com
 kakoune.org # collaborative software project
 kansasreflector.com # newsroom with multiple authors
+keck.usc.edu # university medical school
 kedglobal.com # business newsroom with multiple authors
 keepandroidopen.org
 keepassxc.org # open-source software project
 keepitfree.ai # collectively authored campaign site
 kernel.org # Linux kernel infrastructure
 kernelnewbies.org # Linux community organization
+ketchup3d.github.io # 3D modeling app
 keybase.io
 keycloak.org # open-source software project
 khanacademy.org
 kicad.org # open-source software project
 kidpix.app
+kidscreen.com # entertainment trade publication
+kielinstitut.de # economics research institute
 killscreen.com # magazine with multiple authors
 killthecookiebanner.eu # multi-organization advocacy campaign
 kimi.ai # AI product site with a corporate research blog
@@ -1211,9 +1343,11 @@ kotlinlang.org # open-source programming-language project
 kottke.org
 kqed.org
 krazam.tv
+krea.ai # AI software company
 krita.org
 kukuruku.co
 kxan.com # newsroom with multiple authors
+kyutai.org # AI research lab
 labs.quansight.org # company blog with multiple authors
 labs.ripe.net # institutional publication with multiple authors
 labs.watchtowr.com
@@ -1227,18 +1361,23 @@ laurentiugabriel.github.io # resume and interactive project site
 lavabit.com
 lawfaremedia.org
 layer3intel.com # cybersecurity product site with organizational research
+lbc.co.uk # news network
 leaddev.com # professional publication with multiple authors
 leanprover-community.github.io # multi-author Lean community site
 learn.microsoft.com
 learningmusic.ableton.com
 lectronz.com # hardware marketplace with seller-authored news
+legacy.com # obituary platform
 lesnumeriques.com
 lesswrong.com
+letsbuyspiritair.com # collective purchase campaign
 letsdatascience.com
 letsencrypt.org
 lettersofnote.com
+lexifina.com # legal software company
 lfe.io # collaborative programming-language project
 libertystreeteconomics.newyorkfed.org # institutional publication with multiple authors
+libroot.org # anti-surveillance collective
 lichess.org
 lifehacker.com
 lighthousereports.com # collaborative investigative newsroom
@@ -1253,6 +1392,7 @@ linuxfoundation.org # nonprofit open-source foundation
 linuxfromscratch.org # open-source documentation project
 linuxiac.com
 linuxjournal.com
+liquid.ai # AI research company
 lists.debian.org
 lists.gnu.org
 lite.cnn.com
@@ -1262,6 +1402,7 @@ lji.org # institutional newsroom
 lkml.iu.edu
 lkml.org
 llama.meta.com
+lloydslist.com # maritime news publication
 llvm.org
 lmstudio.ai # AI software company
 localnewsmatters.org # nonprofit newsroom with multiple authors
@@ -1273,17 +1414,20 @@ longreads.com
 lore.kernel.org
 lore.org # Epic Games product website
 loworbitsecurity.com
+lowtechguys.com # two-person software studio
 lowtechmagazine.com
 lrb.co.uk
 lse.ac.uk # university research publication
 lttlabs.com # company research and engineering site
 lua.org # open-source programming-language project
 luajit.org # open-source software project
+lumafield.com # industrial imaging company
 lumon-industries.com
 lunasec.io
 lux.camera
 lwn.net
 lxe.github.io # interactive parody, not a blog
+lynchlab.net # academic research lab
 m.imgur.com
 m.nautil.us
 m.signalvnoise.com
@@ -1295,6 +1439,7 @@ macleans.ca # magazine with multiple authors
 macrumors.com
 macstories.net
 macworld.com
+madebywindmill.com # software studio
 mail-archive.com
 mail-index.netbsd.org # multi-user mailing-list archive
 mail.mozilla.org
@@ -1307,12 +1452,15 @@ makeuseof.com # technology publication with multiple authors
 makezine.com
 malus.sh
 malwarebytes.com # company blog with multiple authors
+manualdousuario.net # technology publication with multiple contributors
 manus.im # corporate announcement site
 marc.info
 marginalrevolution.com
+marginlab.ai # AI company
 marimo.io # company blog with multiple authors
 marker.medium.com
 markets.businessinsider.com
+marketscreener.com # financial news publication
 marketwatch.com
 mas.to
 mastodon.archive.org
@@ -1321,6 +1469,7 @@ mastodon.online # social-media hosting platform
 mastodon.social
 mastodon.world
 matasano.com
+materia-ui.com # user interface toolkit
 math.cmu.edu
 mathandai.org # collectively authored declaration
 mathoverflow.net
@@ -1330,19 +1479,27 @@ mathunion.org # institutional awards site
 matplotlib.org # open-source software project
 matrix.org
 maxsiedentopf.com
+mcdonalds.co.jp # restaurant chain
 mcgill.ca # university newsroom
 mckinsey.com # corporate research publication with multiple authors
 mcsweeneys.net
 med.stanford.edu
 media.ccc.de
+media.mit.edu # university research lab
 mediaite.com
+mediaplaynews.com # trade publication
 medicalxpress.com
 medicine.washu.edu # university medical newsroom
 medium.freecodecamp.com
 medium.freecodecamp.org
 medrxiv.org
+meet.hn # community map
+meidasnews.com # political newsroom
 melmagazine.com
+melurna.com # risk management company
+mendral.com # platform engineering company
 mentalfloss.com
+mercor.com # recruiting and AI company
 mercurial-scm.org # open-source software project
 mercurynews.com
 messenger.abeto.co
@@ -1354,6 +1511,7 @@ metastatus.com
 meteor.com
 metr.org # organizational research blog
 mezha.net # technology newsroom with multiple authors
+micasa.dev # home management app
 micropython.org # open-source software project
 microsoft.ai # corporate product newsroom
 microsoft.github.io
@@ -1363,16 +1521,22 @@ militarytimes.com # newsroom with multiple authors
 mimo.xiaomi.com # Xiaomi team website and blog
 mindgard.ai # cybersecurity company
 minds.md
+mindstudio.ai # AI software company
 minesweeper.mikelacher.com # browser game, not a blog
+minimax.io # AI company and research team
+mining.com # industry newsroom
 minneapolisfed.org # institutional economic publication
 missionlocal.org
 mistral.ai
 mitpress.mit.edu
 mitsloan.mit.edu # university editorial publication
 mixergy.com
+mixfont.com # font generation tools
+mlq.ai # AI news and financial data platform
 mobile.nytimes.com
 mobile.reuters.com
 modal.com # software company
+modelcompare.ai # AI comparison platform
 modelrepublic.org # advocacy publication with multiple authors
 modernfarmer.com
 modular.com
@@ -1392,22 +1556,29 @@ motherjones.com
 motor1.com # automotive newsroom with multiple authors
 motorolanews.com
 motortrend.com # automotive publication with multiple authors
+mouseless.click # keyboard control application
 moz.com
 mozilla.org
 mpv.io
+mrdoob.github.io # interactive graphics demos
+ms.now # news network
 msdn.microsoft.com
 msnbc.msn.com
 mtgox.com
 mturk.com # product service site, not a blog
+mubi.com # film streaming service and magazine
 muckrock.com
 mullvad.net
 musescore.org # open-source music-notation project
+music.apple.com # music streaming service
 mutt.org # open-source email software project
 my.opera.com
 mybricklog.com
 mysk.blog # jointly authored research publication
 nakedsecurity.sophos.com
 nand2tetris.org # collaborative computer-science project
+nanoclaw.dev # software team and product site
+nanolathe.gg # open source game engine
 nasdaq.com
 nationalinterest.org
 nationalpost.com
@@ -1422,12 +1593,15 @@ neon.tech
 neovim.io
 neowin.net
 nerds.airbnb.com
+netbird.io # networking company and team blog
 netblocks.org
 netbsd.org # collaborative software project
 netflixprize.com
 netflixtechblog.com
 netlify.com
 networkworld.com
+netzbremse.de # internet advocacy campaign
+neufangled.com # robotics product site
 neurosciencenews.com
 newatlas.com
 newpipe.net
@@ -1446,17 +1620,21 @@ newscientist.com
 newsletter.eng-leadership.com # coauthored newsletter
 newsletter.posthog.com # company newsletter with multiple authors
 newsletter.semianalysis.com # research newsletter with multiple authors
+newsletter.signoz.io # team newsletter
 newsoffice.mit.edu
 newsroom.fb.com
 newsroom.intel.com
 newstatesman.com
+nextcloud.com # company and community blog
 nextgov.com
 nextjs.org
 nextplatform.com
 nfsu2.xyz # browser game, not a blog
 ngrok.com # company blog with multiple authors
 niemanlab.org
+nightingale.cafe # karaoke app
 nightshade.cs.uchicago.edu
+nikolays.github.io # interactive PostgreSQL simulation
 nim-lang.org
 nino.app
 nippon.com
@@ -1466,6 +1644,7 @@ nltimes.nl
 nmap.org # open-source security project
 nngroup.com
 nobelprize.org
+nobodywho.ai # AI software company
 noctua.at
 nodejs.org
 noemamag.com
@@ -1492,6 +1671,7 @@ nvlabs.github.io
 nybooks.com
 nymag.com
 nzherald.co.nz
+oaklandside.org # local newsroom
 obdev.at
 observablehq.com
 observer.com
@@ -1505,6 +1685,8 @@ oilprice.com # energy publication with multiple authors
 old.reddit.com
 ollama.ai
 ollama.com
+ollaya.dev # decision model software
+olo-desktop.com # Linux desktop project
 omegle.com
 omgubuntu.co.uk
 on.ft.com
@@ -1524,22 +1706,33 @@ openclaw.ai # project blog with multiple authors
 opencode.ai
 openculture.com
 opencv.org # nonprofit organization website and blog
+openeurollm.eu # European research consortium
+openface.co # open model archive
+openintelligence.foundation # advocacy organization
 openjdk.org
+openjev.com # interactive research demo
 openlogi.org # product documentation site, not a blog
+openmedia.org # digital rights organization
 openra.net
 openrefine.org # open-source data-cleaning project
 openreview.net
+openrocket.info # collaborative simulator project
 openrouter.ai # company website and blog
 openrss.org
 openscad.org # open-source software project
+openshot.org # collaborative video editor project
 opensource.apple.com
 opensource.com
 opensource.googleblog.com
+opensource.microsoft.com # Microsoft open source portal
 opensource.posit.co # company publication with multiple authors
+opensourcelowtech.org # gambling site
+openssh.org # collaborative software project
 openssl.org
 opentf.org
 opentools.studio # collaborative open hardware project
 openwall.com
+openwrt.org # collaborative router firmware project
 operating-system-in-1000-lines.vercel.app
 opinionator.blogs.nytimes.com
 opusfived.dev # interactive project, not a blog
@@ -1552,32 +1745,44 @@ osnews.com
 ourworldindata.org
 outsideonline.com
 overkill.wtf
+overpaid.lol # satirical interactive site
 owasp.org # nonprofit application-security organization
+owlsintowels.org # crowdsourced photo gallery
+ownyourphone.org # digital rights campaign
 ox.ac.uk
 oxide.computer
 pagedout.institute # community magazine with multiple authors
 palladiummag.com
+panamericandispatch.org # independent journalism project
 pando.com
 pandoc.org
 pandodaily.com
+pangram.com # AI detection company
 panic.com
 papers.ssrn.com
 paperswelove.org # open-source/community education organization
+paradedb.com # database company and team blog
 pardonsnowden.org
 pastebin.com
 patreon.com # shared creator platform
 patterns.app
+payments.ca # payment infrastructure organization
 pcgamer.com
 pcworld.com
+pdfa.org # industry association
+pele.run # diagram renderer
 penny-arcade.com # publication with multiple authors
 penpot.app # company blog with multiple authors
 people.kernel.org # shared blogging platform
+permit.petercai.com # city-building game
 perplexity.ai # corporate product and publication
 persuasion.community
+perthirtysix.com # multi-author visualization project
 petals.dev # collaborative software project
 petapixel.com
 pew.org
 pewresearch.org
+phenomenalworld.org # multi-author publication
 phind.com
 phoronix.com
 phrack.org # security zine with multiple authors
@@ -1585,21 +1790,27 @@ phys.org
 physics.stackexchange.com
 physicstoday.scitation.org
 physicsworld.com # science publication with multiple authors
+pi.dev # coding agent project
+pigeonsandplanes.com # music publication
 pikimov.com
 pikuma.com # technical blog with multiple authors
 pine64.org
 pinecone.io
 pipewire.org # open-source multimedia project
+pirateface.co # torrent service
 pitchfork.com
 pivot-to-ai.com # no identifiable authored publication
 pkg.go.dev # shared documentation index
 planetary.org
 planetscale.com
+plasma-bigscreen.org # KDE community project
 platform.claude.com # corporate product documentation
 platform.openai.com
 plato.stanford.edu
 plausible.io
+playaphone.com # event phone service
 playhearthstone.com
+playstarfling.com # browser game
 plus.maths.org
 pnas.org
 pnpm.io # project blog with guest authors
@@ -1610,18 +1821,23 @@ pola.rs
 politico.com
 politico.eu
 pollen-robotics.com # company product site
+poloclub.github.io # university research group
 polygon.com
 popsci.com
 popular.info # newsletter with multiple authors
 popularmechanics.com
+portablemarkdown.com # document format specification
 portfolio.com
 portswigger.net
+portwatch-vi.xyz # game performance tracker
 post-gazette.com
+postalpro.usps.com # postal service resource portal
 postgresql.org
 posthog.com
 postmarketos.org # open-source operating-system project
 pragprog.com
 predictors.fail
+president.mit.edu # university administration website
 priceonomics.com
 primeintellect.ai # company publication with multiple authors
 prismml.com # company website and blog
@@ -1629,6 +1845,8 @@ privacyguides.org
 privacyinternational.org
 privateinternetaccess.com
 programmers.stackexchange.com
+project-elyx.github.io # torrent management tool
+projectnomad.us # offline knowledge server
 promptarmor.com
 propublica.org
 prospect.org
@@ -1641,6 +1859,7 @@ psmag.com
 psu.edu # university publication
 psyche.co
 psypost.org
+pub.cba.mit.edu # university publication server
 publicdomainreview.org
 publishersweekly.com # trade publication with multiple authors
 pubmed.ncbi.nlm.nih.gov
@@ -1654,6 +1873,7 @@ pyinfra.com
 python.org
 pytorch.org
 qemu.org # open-source virtualization project
+qlabs.sh # AI research lab
 quad9.net # nonprofit DNS service with a multi-author blog
 qualcomm.com
 qualys.com
@@ -1672,6 +1892,7 @@ racket-lang.org # open-source programming-language project
 rackspace.com
 radar.cloudflare.com
 radar.oreilly.com
+radiancefields.com # multi-author graphics news publication
 railsatscale.com
 rand.org # institutional research publisher
 rapgenius.com
@@ -1679,9 +1900,12 @@ rarehistoricalphotos.com
 ras.ac.uk # institutional science newsroom
 raspberrypi.com
 raspberrypi.org
+ratty-term.org # terminal emulator with an off-site blog
 ravynos.com # software project, not a blog
 rclone.org # open-source software project
 rd.com
+rdi.berkeley.edu # university research center
+rea.tools # engineering tool
 reactjs.org
 reactos.org
 readwriteweb.com
@@ -1692,13 +1916,20 @@ reason.com
 reclaimthenet.org
 recode.net
 recurse.chat
+red-squares.cian.lol # GitHub outage chart
+redact.dev # privacy software company
 redditblog.com
 redfin.com # corporate research publication with multiple authors
 redhat.com
+redis.io # software company and team blog
+reflex.dev # software company
 releases.ubuntu.com
+religionnews.com # news service
+renaultgroup.com # automotive manufacturer
 render.com # company blog with multiple authors
 repebble.com
 replicate.com
+requesty.ai # AI routing service
 research.checkpoint.com # corporate research publication with multiple authors
 research.google
 research.googleblog.com
@@ -1706,6 +1937,7 @@ research.jfrog.com # corporate research publication with multiple authors
 research.meta.ai # organizational research publication
 research.microsoft.com
 researchsquare.com
+respawnfirst.com # gaming news publication
 responsiblestatecraft.org # policy publication with multiple authors
 restofworld.org
 restoreprivacy.com
@@ -1714,7 +1946,9 @@ retool.com
 retractionwatch.com
 retro.social
 retrocomputing.stackexchange.com
+reutersconnect.com # news licensing platform
 revolt.chat
+revscope.co # analytics service blog
 rfc-editor.org
 rfd.shared.oxide.computer # multi-author company design archive
 rietta.com # company blog with multiple authors
@@ -1725,6 +1959,7 @@ rivendell.dmitrybrant.com # interactive project collection, not a blog
 rivian.com
 roadandtrack.com
 rockpapershotgun.com
+rockstarintel.com # gaming newsroom
 rockylinux.org # open-source Linux project
 rollingout.com
 rollingstone.com
@@ -1749,11 +1984,13 @@ san.com # newsroom with multiple authors
 sapiens.org
 savedotorg.org
 saveflipper.ca
+savethearchive.com # collective advocacy campaign
 sbcl.org # collaborative software project
 sbstatesman.com
 scala-lang.org
 scanalyst.fourmilab.ch
 scanofthemonth.com
+sceneandheardnu.com # student publication
 sciam.com
 science.org
 science.sciencemag.org
@@ -1761,7 +1998,9 @@ sciencealert.com
 scienceblogs.com
 sciencebulletin.org
 scienceclock.com
+sciencefocus.com # science magazine
 sciencenews.org
+sciencenorway.no # science newsroom
 scienceswitch.com
 scientificamerican.com
 scikit-learn.org # open-source software project
@@ -1802,6 +2041,8 @@ sfchronicle.com
 sfconservancy.org
 sfstandard.com
 shademap.app
+sheldonbrown.com # cycling articles by multiple authors
+sherwood.news # financial newsroom
 shipmap.org # interactive map, not a blog
 shop.hak5.org
 shopify.engineering
@@ -1815,16 +2056,19 @@ simonsfoundation.org
 simpleflying.com # newsroom with multiple authors
 simplethread.com
 simulavr.com
+sinceyouarrived.world # interactive browser demos
 singularityhub.com
 sitepoint.com
 sitinshade.com
 sixcolors.com
+skoda-storyboard.com # corporate magazine
 slack.com
 slack.engineering
 slackhq.com
 slate.com
 slimemoldtimemold.com
 sloanreview.mit.edu
+slopstrap.mikelacher.com # web design tool
 slow-journalism.com # magazine with multiple authors
 sltrib.com # newsroom with multiple authors
 smallstep.com
@@ -1856,6 +2100,7 @@ sparktoro.com
 specification.website # collaborative specification
 spectator.co.uk
 spectrum.ieee.org
+spelunkr.tv # streaming app
 spillhistorie.no # publication with multiple authors
 spin.atomicobject.com
 splunk.com
@@ -1870,7 +2115,9 @@ stability.ai
 stackoverflow.blog
 standardebooks.org
 stanforddaily.com
+starcraft-shooter-2026.pages.dev # browser game
 starlabs.systems
+starlink.com # satellite internet provider
 starterstory.com
 startupclass.samaltman.com
 startupfortune.com # publication with multiple authors
@@ -1882,6 +2129,7 @@ statnews.com
 status.openai.com
 status.slack.com
 staysaasy.com
+stealmybitcoin.com # online puzzle
 steamdeck.com
 stepsecurity.io
 stimmel-law.com
@@ -1892,10 +2140,15 @@ store.steampowered.com
 storymaps.arcgis.com # shared publishing platform
 strandsagents.com # open-source project with a multi-author blog
 streaming.media.ccc.de
+streetcomplete.app # mapping application
 stripe.com
+stripe.dev # multi-author developer site
+stripes.com # newspaper
+strix.ai # security company blog
 strongtowns.org
 studyfinds.com # publication with multiple authors
 studyfinds.org
+stulle.app # sandwich simulator
 sublimetext.com
 suckless.org # open-source software organization
 supabase.com
@@ -1903,6 +2156,7 @@ supabase.io
 superlogical.com # collectively authored company site
 supernuclear.substack.com
 superset.apache.org
+superspl.at # 3D visualization platform
 superuser.com
 support.apple.com
 support.claude.com
@@ -1913,16 +2167,20 @@ surgehq.ai
 svd.se
 svelte.dev
 swag.htmx.org # merchandise store, not a blog
+swarmtraces.org # multi-author research report
 swift.org
+swipe.futo.tech # keyboard software project
 swissinfo.ch
 sydney.edu.au
 syfy.com
 sympy.org # open-source software project
 system76.com
+systima.ai # AI consultancy
 taalas.com
 tabboo.xyz
 tailscale.com
 tailwindcss.com # corporate blog with multiple authors
+talkie-lm.com # multi-author research article
 talks.golang.org
 tandfonline.com
 tangled.org # project blog with multiple authors
@@ -1930,14 +2188,17 @@ tanstack.com
 taskandpurpose.com # news publication
 taskwarrior.org # open-source software project
 teamblind.com
+teamviewer.com # software company
 tech.dropbox.com
 tech.fortune.cnn.com
+tech.lgbt # social network
 tech.mit.edu
 tech.supercarblondie.com # company publication
 techblog.netflix.com
 techcommunity.microsoft.com
 techdirt.com
 techemails.com
+techfixated.com # science and technology publication
 techinasia.com
 technologyreview.com
 techpolicy.press # policy publication with multiple authors
@@ -1950,12 +2211,14 @@ techxplore.com
 telegram.org
 temporal.io # corporate blog with multiple authors
 terminal.shop
+terra.security # security company
 tesla.com
 teslamotors.com
 testing.gimp.org
 texasmonthly.com
 texasobserver.org # newsroom with multiple authors
 texastribune.org # newsroom with multiple authors
+text.blogosphere.app # blog aggregator
 text.npr.org
 the-decoder.com # publication with multiple authors
 the-independent.com # newspaper with multiple authors
@@ -1963,6 +2226,7 @@ the-scientist.com
 the-tls.co.uk
 theage.com.au
 theamericanscholar.org
+theargumentmag.com # opinion magazine
 theatlanticwire.com
 theautopian.com
 thebaffler.com
@@ -2009,6 +2273,7 @@ therecord.media
 theregister.co.uk
 theregister.com
 thestar.com
+thestateofai.com # AI news publication
 thethingsnetwork.org # open-source IoT organization
 thetimes.com
 thewalrus.ca
@@ -2029,11 +2294,14 @@ timesofisrael.com
 timesonline.co.uk
 tinybird.co # corporate blog with multiple authors
 tinygrad.org # open-source software project
+tinylittleoffice.com # online document tools
+tinysfo.com # interactive airport model
 tinywind.io # no written blog content
 tmpout.sh # zine with multiple authors
 today.duke.edu
 today.ucsd.edu # university newsroom with multiple authors
 together.ai
+tokens.billchambers.me # token cost calculator
 tokio.rs
 tokyoweekender.com
 tomsguide.com
@@ -2050,8 +2318,13 @@ translate.kagi.com
 transportenvironment.org # organizational advocacy publication
 trellner.com # organizational research publication
 triplebyte.com
+trmnl.com # hardware company and community
 trtworld.com # newsroom with multiple authors
+truthout.org # news publication
+try.cloudflare.com # Cloudflare demo service
+tube.kockatoo.org # community video platform
 tug.org # TeX user-group organization
+tui.studio # terminal UI design tool
 turbopuffer.com # company blog with guest authors
 turso.tech # database company
 tuta.com
@@ -2083,8 +2356,11 @@ unicode.org # Unicode Consortium
 unit42.paloaltonetworks.com # research publication with multiple authors
 unite.ai
 universetoday.com
+unkernel.dev # interactive Linux demo
 unrealengine.com
+unric.org # United Nations information center
 unsloth.ai
+updates.thunderbird.net # software update portal
 upi.com # multi-author newswire
 usebruno.com
 usenix.org
@@ -2101,6 +2377,7 @@ vals.ai # company news site with multiple authors
 vancouverisawesome.com # local newsroom with multiple authors
 vanityfair.com
 vatican.va
+vectoral.com # AI infrastructure company
 vectorware.com # team-authored company publication
 venturebeat.com
 venturehacks.com
@@ -2109,8 +2386,10 @@ vibilagare.se
 victoriametrics.com # corporate blog with multiple authors
 videocardz.com # multi-author PC hardware news publication
 videogameschronicle.com # newsroom with multiple authors
+videojs.org # collaborative video player project
 videolan.org
 virtualosmuseum.org
+visitnorway.com # tourism portal
 visual6502.org # collaborative technical project
 visualstudiomagazine.com
 vivaldi.com
@@ -2120,9 +2399,12 @@ vox.com
 voxeu.org
 vscodium.com
 vtdigger.org # newsroom with multiple authors
+vulncheck.com # security research company
 vulture.com
+waag.org # research institute
 wafer.ai # company blog with multiple authors
 wallpaper.com # magazine with multiple authors
+wallstreetraider.com # stock market simulation game
 warontherocks.com
 warp.dev
 washingtonexaminer.com
@@ -2141,10 +2423,13 @@ web.stanford.edu/class
 webassembly.org # open web-standards organization
 webbtelescope.org
 webcache.googleusercontent.com
+webdesignmuseum.org # design archive
 webiterate.dev # organizational research publication
 webkit.org
+weblog.rogueamoeba.com # multi-author software company blog
 weblog.rubyonrails.org
 weforum.org
+weightspacelabs.ai # AI research company
 weirdgloop.org # blog with multiple authors
 well.blogs.nytimes.com
 wesnoth.org # open-source game project
@@ -2160,8 +2445,11 @@ wikimediastatus.net
 wikitok.vercel.app
 windowscentral.com
 windowslatest.com
+windscribe.com # VPN provider with a team blog
 winehq.org
 wired.co.uk
+wired.me # technology magazine
+wjcl.com # television newsroom
 workout.lol
 worksinprogress.co
 worksinprogress.news
@@ -2173,6 +2461,7 @@ writefreely.org # open-source publishing project
 writing.exchange
 wsbtv.com # television newsroom with multiple authors
 www-cdn.anthropic.com
+www1.wdr.de # public broadcaster
 www3.nhk.or.jp
 x.ai # AI company
 x.com
@@ -2192,8 +2481,10 @@ ysph.yale.edu # university publication with multiple authors
 ytch.xyz
 yunohost.org # open-source server project
 yuzu-emu.org # open-source emulator project
+yyhh.org # shared personal website
 z.ai
 zapier.com
+zcode.z.ai # coding product site
 zdnet.com
 zed.dev
 zenodo.org # shared research repository
@@ -2202,3 +2493,4 @@ ziglang.org
 zillow.com # corporate research publication with multiple authors
 zocalopublicsquare.org # nonprofit publication
 zrythm.org # open-source music-software project
+zuckoff.app # camera glasses detection app
