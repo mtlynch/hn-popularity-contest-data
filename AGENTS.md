@@ -6,6 +6,7 @@ Add a domain to the excludes.txt if it is:
   - Do not exclude a blog with occasional guest authors.
 - Exclusively an app rather than any writing-focused website
   - Do not exclude apps that include blogs or longform writing.
+- Do not add a domain if it's a subdomain of an existing domain in `data/domains-meta.csv`
 
 When adding a domain to excludes.txt, add a comment to explain your reason for excluding it.
 
